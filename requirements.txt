@@ -1,0 +1,8 @@
+# Inference dependencies. Recommended Python: 3.10 (supported package range: >=3.10,<3.13).
+# PyTorch CUDA 12.8 build; NVIDIA driver is provided by the host, not pip.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.8.0+cu128       # model inference
+numpy==1.26.4          # array processing
+scipy==1.15.3          # spatial interpolation via nibabel
+nibabel==5.4.2         # NIfTI loading and resampling

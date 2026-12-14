@@ -1,0 +1,40 @@
+{
+  "case_id": "pat-03",
+  "image": "../data/pat03_head_ct.nii.gz",
+  "image_sha256": "f1a02666996ce452b52ea7d169e5296e434537cc7d0febe058d39e672ae5ec32",
+  "weights_sha256": "ddabfd6e1f6832a66622f0c7a6f3277718190683649eb65d44935a2d85ed8725",
+  "input_space": "native",
+  "status": "scored",
+  "scores": {
+    "intracranial_hemorrhage": 0.315162,
+    "cerebral_infarction": -0.035899,
+    "lacunar_infarction": -0.031427,
+    "ventricular_enlargement": -0.035077,
+    "midline_shift": 0.148188,
+    "mass": -0.089186,
+    "brain_atrophy": -0.004337,
+    "white_matter_disease": 0.042255,
+    "brain_edema_swelling": 0.306305,
+    "extraaxial_effusion": 0.008892,
+    "cranial_postoperative": 0.094196,
+    "encephalomalacia": -0.039183
+  },
+  "reference_scores_01": {
+    "intracranial_hemorrhage": 0.989038,
+    "cerebral_infarction": 0.374529,
+    "lacunar_infarction": 0.389607,
+    "ventricular_enlargement": 0.377284,
+    "midline_shift": 0.892541,
+    "mass": 0.218559,
+    "brain_atrophy": 0.484515,
+    "white_matter_disease": 0.646489,
+    "brain_edema_swelling": 0.987578,
+    "extraaxial_effusion": 0.531713,
+    "cranial_postoperative": 0.793418,
+    "encephalomalacia": 0.363603
+  },
+  "numeric_precision": "Recorded server values rounded to six decimals; not a bit-exact guarantee across devices/runtimes.",
+  "purpose": "Selected functional demonstration, not an unbiased validation sample; all twelve scores retained.",
+  "calibrated": false,
+  "ground_truth_labels": null
+}

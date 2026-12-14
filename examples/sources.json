@@ -1,0 +1,39 @@
+{
+  "dataset_title": "UCLH Stroke EIT Dataset - Radiology Data",
+  "dataset_doi": "10.5281/zenodo.1215676",
+  "dataset_url": "https://zenodo.org/records/1215676",
+  "creators": [
+    "Nir Goren",
+    "Thomas Dowrick",
+    "James Avery",
+    "David Holder"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_metadata_source": "https://api.datacite.org/dois/10.5281/zenodo.1215676",
+  "checked_date": "2026-12-14",
+  "cases": [
+    {
+      "case_id": "pat-03",
+      "file": "data/pat03_head_ct.nii.gz",
+      "image_sha256": "f1a02666996ce452b52ea7d169e5296e434537cc7d0febe058d39e672ae5ec32",
+      "source_archive": "Patient_Reports_03.zip",
+      "source_member": "pat-03/func/pat-03_CT_Plain_Brain_(Stroke)_e1.nii.gz",
+      "source_report_member": "pat-03/Patient03.pdf",
+      "license": "CC-BY-4.0",
+      "changes": "File renamed only; compressed NIfTI bytes unchanged. Original PDF and JSON sidecars are not included.",
+      "reference_outputs": "expected/pat-03.json"
+    },
+    {
+      "case_id": "pat-09",
+      "file": "data/pat09_head_ct.nii.gz",
+      "image_sha256": "2b5a299a5dbaed9555994eff9892d2eccc4bef802224b8034bff310012be88aa",
+      "source_archive": "Patient_Reports_09.zip",
+      "source_member": "pat-09/func/pat-09_CT_Plain_Brain_(Stroke)_e1.nii.gz",
+      "source_report_member": "pat-09/Patient09.pdf",
+      "license": "CC-BY-4.0",
+      "changes": "File renamed only; compressed NIfTI bytes unchanged. Original PDF and JSON sidecars are not included.",
+      "reference_outputs": "expected/pat-09.json"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "format": "cranioscope12_whole_v1",
+  "tasks": [
+    "intracranial_hemorrhage",
+    "cerebral_infarction",
+    "lacunar_infarction",
+    "ventricular_enlargement",
+    "midline_shift",
+    "mass",
+    "brain_atrophy",
+    "white_matter_disease",
+    "brain_edema_swelling",
+    "extraaxial_effusion",
+    "cranial_postoperative",
+    "encephalomalacia"
+  ],
+  "weights_sha256": "ddabfd6e1f6832a66622f0c7a6f3277718190683649eb65d44935a2d85ed8725",
+  "source_checkpoint_sha256": "e9d53ba379b8b4028a8e1454dccac90aa209b83b311f82ebb858813eb9504d8e",
+  "source_epoch": 4,
+  "geometry": {
+    "spacing_xyz_mm": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "roi_zyx": [
+      96,
+      256,
+      384
+    ]
+  },
+  "prompt_health": {
+    "prompt_pair_distances": {
+      "intracranial_hemorrhage": 0.96934974193573,
+      "cerebral_infarction": 0.824533224105835,
+      "lacunar_infarction": 1.2180207967758179,
+      "ventricular_enlargement": 0.9541712999343872,
+      "midline_shift": 0.9607628583908081,
+      "mass": 0.9311383366584778,
+      "brain_atrophy": 0.9077810049057007,
+      "white_matter_disease": 1.0350359678268433,
+      "brain_edema_swelling": 1.1640352010726929,
+      "extraaxial_effusion": 1.2044914960861206,
+      "cranial_postoperative": 0.9053571224212646,
+      "encephalomalacia": 1.0127490758895874
+    },
+    "text_direction_variance": 0.643683910369873,
+    "numerically_distinct": true
+  },
+  "reference_cache_max_abs_error": 2.086162567138672e-07,
+  "export_runtime": {
+    "backend_policy": "fp32_cudnn_tf32_v1",
+    "torch": "2.8.0+cu128",
+    "torch_cuda": "12.8",
+    "cudnn": 92400,
+    "device": "cuda:0"
+  },
+  "prompts_sha256": "05116120002acfa843d73fe984763f4a0dc69f0bd134644bab0744bf46ba2f08",
+  "model_name": "CranioScope-12",
+  "release_version": "0.1.0"
+}

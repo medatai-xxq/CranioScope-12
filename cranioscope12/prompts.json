@@ -1,0 +1,148 @@
+{
+  "diseases": [
+    {
+      "id": "intracranial_hemorrhage",
+      "name": "颅内出血",
+      "positive_prompts": [
+        "颅内可见出血。",
+        "颅内可见积血或血肿。"
+      ],
+      "negative_prompts": [
+        "颅内未见出血。",
+        "颅内未见积血或血肿。"
+      ]
+    },
+    {
+      "id": "cerebral_infarction",
+      "name": "脑梗死（含腔隙性，需明确报告诊断）",
+      "positive_prompts": [
+        "脑内可见脑梗死灶。",
+        "脑实质可见脑梗死。"
+      ],
+      "negative_prompts": [
+        "脑内未见梗死灶。",
+        "脑实质未见脑梗死。"
+      ]
+    },
+    {
+      "id": "lacunar_infarction",
+      "name": "腔隙性脑梗死",
+      "positive_prompts": [
+        "脑内可见腔隙性梗死灶。",
+        "脑实质可见腔隙性脑梗死。"
+      ],
+      "negative_prompts": [
+        "脑内未见腔隙性梗死灶。",
+        "脑实质未见腔隙性脑梗死。"
+      ]
+    },
+    {
+      "id": "ventricular_enlargement",
+      "name": "脑室扩大或脑积水",
+      "positive_prompts": [
+        "脑室扩大。",
+        "脑室系统扩大并可见脑积水。"
+      ],
+      "negative_prompts": [
+        "脑室大小正常。",
+        "脑室系统未见扩大或脑积水。"
+      ]
+    },
+    {
+      "id": "midline_shift",
+      "name": "中线移位",
+      "positive_prompts": [
+        "中线结构发生移位。",
+        "中线结构偏移。"
+      ],
+      "negative_prompts": [
+        "中线结构居中。",
+        "中线结构未见移位。"
+      ]
+    },
+    {
+      "id": "mass",
+      "name": "颅内占位性病变",
+      "positive_prompts": [
+        "颅内可见占位性病变。",
+        "脑内可见肿块。"
+      ],
+      "negative_prompts": [
+        "颅内未见占位性病变。",
+        "脑内未见肿块。"
+      ]
+    },
+    {
+      "id": "brain_atrophy",
+      "name": "脑萎缩",
+      "positive_prompts": [
+        "可见脑萎缩。",
+        "脑实质可见脑萎缩表现。"
+      ],
+      "negative_prompts": [
+        "未见明显脑萎缩。",
+        "脑实质未见脑萎缩。"
+      ]
+    },
+    {
+      "id": "white_matter_disease",
+      "name": "脑白质病变",
+      "positive_prompts": [
+        "脑白质可见病变。",
+        "可见脑白质疏松改变。"
+      ],
+      "negative_prompts": [
+        "脑白质未见明显异常。",
+        "未见脑白质病变。"
+      ]
+    },
+    {
+      "id": "brain_edema_swelling",
+      "name": "脑水肿／肿胀",
+      "positive_prompts": [
+        "脑组织可见水肿。",
+        "脑组织可见肿胀。"
+      ],
+      "negative_prompts": [
+        "脑组织未见水肿。",
+        "脑组织未见肿胀。"
+      ]
+    },
+    {
+      "id": "extraaxial_effusion",
+      "name": "硬膜下／硬膜外积液",
+      "positive_prompts": [
+        "颅内可见硬膜下积液。",
+        "颅内可见硬膜外积液。"
+      ],
+      "negative_prompts": [
+        "颅内未见硬膜下积液。",
+        "颅内未见硬膜外积液。"
+      ]
+    },
+    {
+      "id": "cranial_postoperative",
+      "name": "颅脑术后状态",
+      "positive_prompts": [
+        "颅脑可见术后改变。",
+        "颅骨及颅内可见手术后改变。"
+      ],
+      "negative_prompts": [
+        "颅脑未见术后改变。",
+        "颅骨及颅内未见手术后改变。"
+      ]
+    },
+    {
+      "id": "encephalomalacia",
+      "name": "脑软化灶",
+      "positive_prompts": [
+        "脑内可见软化灶。",
+        "脑组织可见软化改变。"
+      ],
+      "negative_prompts": [
+        "脑内未见软化灶。",
+        "脑组织未见软化改变。"
+      ]
+    }
+  ]
+}

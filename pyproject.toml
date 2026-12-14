@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cranioscope12"
+version = "0.1.0"
+description = "Non-commercial research inference for twelve head CT findings"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = {file = "LICENSE"}
+dependencies = ["torch==2.8.0", "numpy==1.26.4", "scipy==1.15.3", "nibabel==5.4.2"]
+
+[project.scripts]
+cranioscope12 = "cranioscope12.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["cranioscope12*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+cranioscope12 = ["prompts.json"]

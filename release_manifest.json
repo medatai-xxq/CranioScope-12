@@ -1,0 +1,55 @@
+{
+  "model": "CranioScope-12",
+  "version": "0.1.0",
+  "prepared_date": "2026-12-14",
+  "scope": "inference_code_only",
+  "artifacts_repository": "https://huggingface.co/medatai/CranioScope-12",
+  "external_artifacts": {
+    "weights/weights.pt": {
+      "sha256": "ddabfd6e1f6832a66622f0c7a6f3277718190683649eb65d44935a2d85ed8725",
+      "url": "https://huggingface.co/medatai/CranioScope-12/resolve/main/weights/weights.pt?download=true"
+    },
+    "examples/data/pat03_head_ct.nii.gz": {
+      "sha256": "f1a02666996ce452b52ea7d169e5296e434537cc7d0febe058d39e672ae5ec32",
+      "url": "https://huggingface.co/medatai/CranioScope-12/resolve/main/examples/data/pat03_head_ct.nii.gz?download=true"
+    },
+    "examples/data/pat09_head_ct.nii.gz": {
+      "sha256": "2b5a299a5dbaed9555994eff9892d2eccc4bef802224b8034bff310012be88aa",
+      "url": "https://huggingface.co/medatai/CranioScope-12/resolve/main/examples/data/pat09_head_ct.nii.gz?download=true"
+    }
+  },
+  "files": {
+    ".gitattributes": "8001c9bac2e3c80873c78cfc99b7b49fb2dc8709997e80961e7da6097fc14c60",
+    ".gitignore": "68bfb7461f215bfe4dda9f5f6b7313c4391d7c6aaadc96c8a31f16fa8c321c94",
+    "LICENSE": "1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1",
+    "LICENSE.txt": "1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1",
+    "README.md": "f0c5966c0ff645f7187419c63ec716aeca5bce73a80c90ab958a54fc1697a5c3",
+    "THIRD_PARTY_LICENSES.md": "56ebe41ccb7575b1ddd1718dd02e1a10e804473a3c6465208aa037c9b8032b2a",
+    "cranioscope12/__init__.py": "c4149f922c384b3048b8c36c9462ceb4d9fc879240ca36d794818c4907423911",
+    "cranioscope12/__main__.py": "9e15d38bef5dace9ef7b0c4f0b2ff8d68547b7c7b04a2bc6cda3bcb77bd3564a",
+    "cranioscope12/contracts.py": "4c534aa5ad3f5609db2194e26863de2fce1b3e9e54b373392dd6ef06b3caa4f0",
+    "cranioscope12/networks/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "cranioscope12/networks/building_blocks/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "cranioscope12/networks/building_blocks/helper.py": "557db9181cfc9cc783519dbe88ca9aae584112c77d08cb6df1f2fd4fd555e88d",
+    "cranioscope12/networks/building_blocks/plain_conv_encoder.py": "36f53cb2bb7012bea5edeb31c314c72c1e540223a456ab7e9025e316a087a431",
+    "cranioscope12/networks/building_blocks/simple_conv_blocks.py": "1aac9675f0b5e35ede7b33834340c0e576a47a13891f4ae55db4c42a9310151a",
+    "cranioscope12/preprocess.py": "482ddb340aa44388aeba832fd70a9866f572c77b27cf5c28246968064991afc3",
+    "cranioscope12/prompts.json": "05116120002acfa843d73fe984763f4a0dc69f0bd134644bab0744bf46ba2f08",
+    "cranioscope12/scoring.py": "33bf1b5e351f3713ce8cb64b77d529a373b64c85ce0f743667ac8d25696b9614",
+    "cranioscope12/visual.py": "c0b96ec00b191c63507407fb525f739d226861eb902a3b92b57908a9c41dd915",
+    "docs/INFERENCE.md": "0dc3bf1becf971526b201448d9cc3b03bef92a96e98bd52a284b23ab59a69a74",
+    "examples/LICENSE-CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "examples/README.md": "8061a166d6ea5c2f8cdf505931cd6f2d3d1b4f90ef0ee1245563d6e3b9c95311",
+    "examples/expected/pat-03.json": "9525bc3b8bb81e38172184ae2d08580fc7636da9e7f6702c26d4b37322e10f5a",
+    "examples/expected/pat-09.json": "bb0e746891532256711504f0ac367912cf47cbd2ef697453d2382771bf865ddd",
+    "examples/sources.json": "b7317006c84007b7190bfad64f47231fbb3239266f2c3c74a106e50278441359",
+    "pyproject.toml": "c7fea307dc694e5193f5754497c00c18a5556256ae11504cdc1fffab8db2842d",
+    "requirements.txt": "258619387eb29789992b0f2931e41041dcc3c3e6a32ba76aadd1197adddd1f3b",
+    "scripts/smoke_infer.py": "2d826e2d3ce14206792cbcdf05b17413cd05c3b19f3de9b919600e4646ef5a8b",
+    "scripts/verify_release.py": "736b09e97760515fe7b74d70502937fe50a583952d88cd15cae182ba49b45fb6",
+    "tests/test_inference.py": "71d171928f577909ad8b6d47e66f9f2f659a9538697c8b6ce8e48fd4b4d5e01c",
+    "tests/test_release_checks.py": "217a12f0b838901c317438009d8cd00c2e87fd458bae3561acb1ec56adce3b90",
+    "tests/test_smoke_output.py": "ff04b6b53f2074c2216f9a0bdb943ca153ae78f93d935d8d6179ad6a54d5a5d4",
+    "weights/model.json": "d5950a808a14d9cdc70e27302e8f17b41996f7d929dd05dc12ec2dab4afd0ae6"
+  }
+}
