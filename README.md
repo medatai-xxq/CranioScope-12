@@ -1,5 +1,7 @@
 # CranioScope-12
 
+**简体中文** | [English](README.en.md)
+
 **颅脑 CT 十二项征象参考评分 · 仅推理发布候选 · 非商业研究用途**
 
 CranioScope-12 将一份三维颅脑 CT（`.nii` / `.nii.gz`）转换为十二项结构化参考评分，
